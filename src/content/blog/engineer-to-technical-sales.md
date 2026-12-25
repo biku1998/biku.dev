@@ -25,15 +25,13 @@ That's not the picture I had of a sales job.
 
 ## The database we never built
 
-Reading about all this reminded me of something from my [7k DAU post](/blog/mvp-to-7k-dau).
+When I was building a learning platform, a client asked for their own dedicated database. People on our side had started pushing for it too.
 
-A client once asked us for their own dedicated database. Internally it was turning into a real push. I went back to our contact there, clarified what they needed, and talked about what it would do to the price. They said "not needed."
+Before building anything, I went and talked to our contact at the client. What did they actually need? And did they know it would change the price? Once we'd gone through both, the answer was "not needed."
 
-I put that story under "what we refused to build." I thought of it as an engineering decision.
+That was it. No design doc, no migration, no extra database to look after for years. One conversation did more than any code I could have written that week.
 
-Now I'm not sure it was. No architecture skill was involved. It was one conversation about what they wanted and what it would cost, and it saved us more work than most code I could have written that week.
-
-Apparently sales people have a name for this. They call it discovery. To me it just felt like debugging, except the bug was in the requirement.
+At the time I didn't think of it as anything special. Now I know sales people have a name for it: discovery. To me it felt like debugging, except the bug was in the requirement.
 
 ## Is it real, or is it hype?
 
