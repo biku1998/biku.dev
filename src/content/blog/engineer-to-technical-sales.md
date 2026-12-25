@@ -23,16 +23,6 @@ Some of them look a lot like engineering. Anthropic has a posting for an [Applie
 
 That's not the picture I had of a sales job.
 
-## The database we never built
-
-When I was building a learning platform, a client asked for their own dedicated database. People on our side had started pushing for it too.
-
-Before building anything, I went and talked to our contact at the client. What did they actually need? And did they know it would change the price? Once we'd gone through both, the answer was "not needed."
-
-That was it. No design doc, no migration, no extra database to look after for years. One conversation did more than any code I could have written that week.
-
-At the time I didn't think of it as anything special. Now I know sales people have a name for it: discovery. To me it felt like debugging, except the bug was in the requirement.
-
 ## Is it real, or is it hype?
 
 The numbers are a bit silly. Revelio Labs counted [fewer than 150 new forward deployed engineer postings](https://www.reveliolabs.com/news/tech/forward-deployed-engineer-jobs-salary) in January 2025, and more than 7,500 in October 2026.
